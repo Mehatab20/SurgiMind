@@ -3,3 +3,5 @@ numpy
 scikit-learn
 joblib
 matplotlib
+flask>=2.0.0
+
